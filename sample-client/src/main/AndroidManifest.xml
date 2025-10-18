@@ -1,0 +1,14 @@
+<manifest package="com.example.account.sample">
+    <uses-permission android:name="com.example.account.permission.ACCOUNT_SDK" />
+
+    <application
+        android:label="Sample Client"
+        android:icon="@mipmap/ic_launcher">
+        <activity android:name=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

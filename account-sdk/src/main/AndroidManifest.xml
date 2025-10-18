@@ -1,0 +1,19 @@
+<manifest package="com.example.account.sdk">
+    <uses-permission android:name="com.example.account.permission.ACCOUNT_SDK" />
+
+    <permission
+        android:name="com.example.account.permission.ACCOUNT_SDK"
+        android:protectionLevel="signature" />
+
+    <application>
+        <service
+            android:name=".service.AccountSdkService"
+            android:exported="true"
+            android:foregroundServiceType="connectedDevice"
+            android:permission="com.example.account.permission.ACCOUNT_SDK">
+            <intent-filter>
+                <action android:name="com.example.account.sdk.BIND" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
